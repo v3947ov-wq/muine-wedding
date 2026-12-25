@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://svadbavmuine.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://svadbavmuine.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://svadbavmuine.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://svadbavmuine.com/"/>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://svadbavmuine.com/img/hero.jpg</image:loc><image:title>Свадебная церемония на пляже в Муйне</image:title></image:image>
@@ -12,50 +13,80 @@
   </url>
   <url>
     <loc>https://svadbavmuine.com/svadba-vo-vietname/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/simvolicheskaya-svadba/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/vecher-u-bassejna/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/svadba-fantiet/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/ceny/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/dokumenty-dlya-svadby-vo-vietname/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/pogoda-v-muine-dlya-svadby/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://svadbavmuine.com/svadba-v-medovyj-mesyac/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://svadbavmuine.com/predlozhenie-ruki-i-serdtsa/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://svadbavmuine.com/img/proposal-sunset-kiss.jpg</image:loc></image:image>
+    <image:image><image:loc>https://svadbavmuine.com/img/proposal-ring-box.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://svadbavmuine.com/o-nas/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://svadbavmuine.com/img/wed-arch-couple.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://svadbavmuine.com/muine-nyachang-fukuok-svadba/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://svadbavmuine.com/img/beach-dance.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://svadbavmuine.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://svadbavmuine.com/en/"/><xhtml:link rel="alternate" hreflang="ru" href="https://svadbavmuine.com/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://svadbavmuine.com/img/hero.jpg</image:loc></image:image>
   </url>
 </urlset>
